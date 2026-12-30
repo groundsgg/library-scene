@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/groundsgg/library-scene/compare/v1.0.1...v1.0.2) (2026-12-30)
+
+
+### Documentation
+
+* add MIT license for the scene library ([#38](https://github.com/groundsgg/library-scene/issues/38)) ([ac59b20](https://github.com/groundsgg/library-scene/commit/ac59b2034f1cf07aca45069dca41e6eada4acdaf)), refs [#37](https://github.com/groundsgg/library-scene/issues/37)
+
 ## [1.0.1](https://github.com/groundsgg/library-scene/compare/v1.0.0...v1.0.1) (2026-11-19)
 
 
